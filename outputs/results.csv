@@ -1,4 +1,4 @@
 Model,CV F1 (mean),Test Accuracy,Test ROC-AUC
-Logistic Regression,0.78,0.658,0.589
-Random Forest,0.797,0.671,0.639
-Gradient Boosting,0.78,0.582,0.532
+Logistic Regression,0.939,0.873,0.948
+Random Forest,0.944,0.873,0.938
+Gradient Boosting,0.958,0.899,0.945
