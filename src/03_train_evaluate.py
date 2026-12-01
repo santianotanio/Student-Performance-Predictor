@@ -13,7 +13,7 @@ from sklearn.ensemble import RandomForestClassifier, GradientBoostingClassifier
 from sklearn.metrics import (classification_report, confusion_matrix,
                              roc_auc_score, accuracy_score)
 
-USE_PREVIOUS_GRADES = True
+USE_PREVIOUS_GRADES = False
 RANDOM_STATE = 42
 
 df = load_data()
