@@ -25,7 +25,7 @@ Place `student-mat.csv` in the `data/` folder.
 
 ## Key findings
 - 67.1% of students passed, so the classes are imbalanced (about 2:1).
-- Past failures matter a lot: pass rate is 75% with 0 failures, 48% with 1, and under 26% with 2 or more.
+- Past failures matter a lot: pass rate is 75% with 0 failures, 48% with 1, and about 21% with 2 or more.
 - Students who failed averaged more absences (6.8) than those who passed (5.2).
 - Study time showed a modest link: students studying 5+ hours averaged about 11.3 vs about 10.1 for under 5 hours.
 
@@ -60,7 +60,7 @@ python src/03_train_evaluate.py
 Run from the project root.
 
 ## Experiment: including earlier grades (G1, G2)
-Setting `USE_PREVIOUS_GRADES = True` raised the best model's test accuracy from 0.67 to [your number]
-and ROC-AUC from 0.64 to [your number]. This is data leakage: G1 and G2 are earlier grades in the
+Setting `USE_PREVIOUS_GRADES = True` raised the best model's test accuracy from 0.67 to 0.87
+and ROC-AUC from 0.64 to 0.94. This is data leakage: G1 and G2 are earlier grades in the
 same course, so the model mostly learns that students who did well before do well again.
 It is not useful for early prediction, which is why the main results exclude them.
