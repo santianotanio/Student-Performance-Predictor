@@ -58,3 +58,9 @@ python src/02_explore.py
 python src/03_train_evaluate.py
 ```
 Run from the project root.
+
+## Experiment: including earlier grades (G1, G2)
+Setting `USE_PREVIOUS_GRADES = True` raised the best model's test accuracy from 0.67 to [your number]
+and ROC-AUC from 0.64 to [your number]. This is data leakage: G1 and G2 are earlier grades in the
+same course, so the model mostly learns that students who did well before do well again.
+It is not useful for early prediction, which is why the main results exclude them.
